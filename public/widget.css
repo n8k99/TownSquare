@@ -521,7 +521,7 @@
 .townsquare--expanded {
   position: fixed;
   inset: 0;
-  --ts-scene-floor: calc(var(--ts-toolbar-overlay, 53px) + 10px);
+  --ts-scene-floor: var(--ts-toolbar-overlay, 53px);
   z-index: 2147483000;
   width: 100vw;
   height: 100dvh;
@@ -562,15 +562,6 @@
 .townsquare--expanded .townsquare__stage {
   flex: 1 1 auto;
   min-height: 0;
-}
-
-.townsquare--expanded .townsquare-avatar__below {
-  top: auto;
-  bottom: calc(100% + 8px);
-}
-
-.townsquare--expanded .townsquare-avatar__below--peer {
-  bottom: calc(100% + 6px);
 }
 
 .townsquare .prop--tree .canopy {
