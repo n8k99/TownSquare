@@ -28,7 +28,7 @@
 
 .townsquare {
   --ts-stage-height: 180px;
-  --ts-scene-floor: 53px;
+  --ts-scene-floor: 90px;
   /* Space below the stage for the touch toolbar (see .townsquare__toolbar). */
   --ts-toolbar-reserve: 80px;
   position: relative;
